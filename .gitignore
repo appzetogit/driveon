@@ -3,8 +3,6 @@ node_modules/
 */node_modules/
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Logs
@@ -17,7 +15,6 @@ pnpm-debug.log*
 # OS / Editor
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -37,3 +34,4 @@ backend/config/*firebase*.json
 backend/public/uploads/*
 !backend/public/uploads/.gitkeep
 
+config.bat
